@@ -25,7 +25,7 @@ class FailedAction extends Action
         $this->schema([
             TextInput::make('reason'),
             TextInput::make('message')
-                ->helperText(fn($record) => 'The system will process a refund and the balance will be increased by the specified amount of '.($record->id).' for this transaction')
+                ->helperText(fn ($record) => 'The system will process a refund and the balance will be increased by the specified amount of '.($record->id).' for this transaction')
                 ->visible(fn (Model $record) => $record->id === 1),
             TextInput::make('password')
                 ->password()

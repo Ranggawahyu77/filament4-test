@@ -17,10 +17,10 @@ class ManagementApplicationFirewallMiddleware
     public function handle(Request $request, Closure $next): Response
     {
         $sampleWhitelistIp = [
-            "127.0.0.1",
-            "206.189.43.14/32",
-            "202.152.138.78/32",
-            "111.119.219.131/32"
+            '127.0.0.1',
+            '206.189.43.14/32',
+            '202.152.138.78/32',
+            '111.119.219.131/32',
         ];
 
         abort_if(
